@@ -14,6 +14,30 @@
     "url": "https://github.com/rawshanoff/medx-021-releases/releases/download/v1.1.102/021-1.1.102-lite.zip",
     "sha256": "483cb78c041d155779b1eeb7ea724fc776e408eb60fefb3feeeefb3c5c60fb0d",
     "size": 2060340,
-    "libs": "e5b5d1cc78302781"
+    "libs": "e5b5d1cc78302781",
+    "telegram": {
+      "parts": [
+        {
+          "file_id": "BQACAgIAAyEGAATiX3V3AAOnayBd8k2vkHVcviaP6cDu8AvU8gUAAmS1AAJxVQFJa9v2270Y8lY9BA",
+          "size": 2060340
+        }
+      ]
+    }
+  },
+  "telegram": {
+    "parts": [
+      {
+        "file_id": "BQACAgIAAyEGAATiX3V3AAOkayBdnISz6miiwgSlR8vnoLeQ7VoAAmC1AAJxVQFJP8OlwpO3NCU9BA",
+        "size": 19922944
+      },
+      {
+        "file_id": "BQACAgIAAyEGAATiX3V3AAOlayBdw79GjqnQVVGPObP05pU-NrMAAmK1AAJxVQFJEvAy58hv5vE9BA",
+        "size": 17499153
+      }
+    ],
+    "updater": {
+      "file_id": "BQACAgIAAyEGAATiX3V3AAOmayBd7Y_Lz8vrjyAGaKoK3StmJWYAAmO1AAJxVQFJHhXsmWRHNLM9BA",
+      "size": 18871741
+    }
   }
 }
