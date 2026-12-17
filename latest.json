@@ -1,25 +1,25 @@
 {
-  "version": "1.1.103",
-  "url": "https://github.com/rawshanoff/medx-021-releases/releases/download/v1.1.103/021-1.1.103.zip",
-  "sha256": "f8522164e6cd6d7514905509741a98471733ae5d62a96bbabfccb054400983e3",
-  "notes": "Меньше ложных тревог:\n- Администратор больше не получает в Telegram сообщения об ошибке, когда пациент заблокировал бота или пропал интернет при отправке вызова, просьбы об оценке или результата анализа.\n- Обычные случаи больше не считаются ошибкой: приём без анализов, пациент без телефона и Telegram, оплата до открытия смены, нет бота для пациентов.\n- Если база данных не отвечает, панель владельца, календарь выручки, оценки, история пациента и «Ожидают оплаты» показывают понятное сообщение «База данных не отвечает».",
-  "published_at": "2026-12-15T05:28:25.858333+00:00",
-  "size": 37429541,
+  "version": "1.1.104",
+  "url": "https://github.com/rawshanoff/medx-021-releases/releases/download/v1.1.104/021-1.1.104.zip",
+  "sha256": "969f3384dd9a3b71c11c3118d34fdd63581b142931b767c0a99760324dc9516a",
+  "notes": "Вечерний отчёт больше не теряется без интернета: программа отправляет его каждые 5 минут, пока он не дойдёт до владельца.",
+  "published_at": "2026-12-17T16:20:12.538751+00:00",
+  "size": 37429371,
   "updater": {
     "sha256": "71e8f4c6c85db65783079c0116473ccbf02cccfeadebd766bbdb917d929403a1",
-    "url": "https://github.com/rawshanoff/medx-021-releases/releases/download/v1.1.103/medx-updater.exe",
+    "url": "https://github.com/rawshanoff/medx-021-releases/releases/download/v1.1.104/medx-updater.exe",
     "size": 18871741
   },
   "lite": {
-    "url": "https://github.com/rawshanoff/medx-021-releases/releases/download/v1.1.103/021-1.1.103-lite.zip",
-    "sha256": "4577fb348bb5c065852d52dcf892a3e67a4f3ef0fae58d60716e50b01b76c1a9",
-    "size": 2064899,
+    "url": "https://github.com/rawshanoff/medx-021-releases/releases/download/v1.1.104/021-1.1.104-lite.zip",
+    "sha256": "6ec64a3d446114af5aadd74ee294c752695988587b3573a6241a40fcf67279aa",
+    "size": 2065916,
     "libs": "e5b5d1cc78302781",
     "telegram": {
       "parts": [
         {
-          "file_id": "BQACAgIAAyEGAATiX3V3AAOrayDQF2TUMVQlaxBh7LR_f2otTGAAAjamAAJxVQlJfD6IqLKXRWo9BA",
-          "size": 2064899
+          "file_id": "BQACAgIAAyEGAATiX3V3AAOvayQMVMJIPAemJTgdysGwSU4qYPkAAoesAAJ6qiBJsFpcmtme4o89BA",
+          "size": 2065916
         }
       ]
     }
@@ -27,16 +27,16 @@
   "telegram": {
     "parts": [
       {
-        "file_id": "BQACAgIAAyEGAATiX3V3AAOoayDQEaNYxlYlUWEgWim61xp8WnUAAjOmAAJxVQlJtv6-mnXM8Nk9BA",
+        "file_id": "BQACAgIAAyEGAATiX3V3AAOsayQL-jml9VrjR3n8Ln5zW0JRhFkAAoGsAAJ6qiBJfzfc358NSes9BA",
         "size": 19922944
       },
       {
-        "file_id": "BQACAgIAAyEGAATiX3V3AAOpayDQFBQWSWzaNrubg0kOBex9hT8AAjSmAAJxVQlJSOQJ5lTjLJ89BA",
-        "size": 17506597
+        "file_id": "BQACAgIAAyEGAATiX3V3AAOtayQMI9z4xfEQ-adsmz2mpvd7KMoAAoOsAAJ6qiBJh4YWtqHiAVk9BA",
+        "size": 17506427
       }
     ],
     "updater": {
-      "file_id": "BQACAgIAAyEGAATiX3V3AAOqayDQFwJrSNidOtEZv1f1Qm7UyEcAAjWmAAJxVQlJgbMOpD4V8-M9BA",
+      "file_id": "BQACAgIAAyEGAATiX3V3AAOuayQMT7nyKzdUqJfhqhZ8IhU6W9sAAoasAAJ6qiBJuDHIi1GAslg9BA",
       "size": 18871741
     }
   }
